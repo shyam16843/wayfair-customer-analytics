@@ -233,11 +233,9 @@ The project presentation provides a summary of the business problem, analytical 
 
 ## 12. Contact
 
-**Navneeth V P**
+**GitHub:** [github.com/shyam16843](https://github.com/shyam16843/)
 
-- **GitHub:** [Add your GitHub profile](https://github.com/)
-- **LinkedIn:** [Add your LinkedIn profile](https://www.linkedin.com/)
-
+**LinkedIn:** [Ghanashyam TV](https://linkedin.com/in/ghanashyam-tv)
 ---
 
 **Project completed as part of the Data Analytics course at Blearn Academy.**
